@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1120" />
+
+    <!-- Primary SEO meta tags -->
+    <title>AsurPay — Modern ATM Banking System</title>
+    <meta
+      name="description"
+      content="AsurPay is a secure, modern ATM banking simulator. Create an account, deposit, withdraw, transfer money and track your transaction history in a polished, responsive dashboard."
+    />
+    <meta name="author" content="Aashish Bharti" />
+    <meta
+      name="keywords"
+      content="ATM, banking, fintech, FastAPI, React, open source, money transfer, dashboard"
+    />
+    <link rel="canonical" href="https://github.com/aashishbharti04/asurpay" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AsurPay — Modern ATM Banking System" />
+    <meta
+      property="og:description"
+      content="A secure, modern ATM banking simulator with a premium responsive dashboard. Open source."
+    />
+    <meta property="og:site_name" content="AsurPay" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Set theme before paint to avoid a flash of the wrong color scheme. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('asurpay-theme');
+          var prefersDark = window.matchMedia(
+            '(prefers-color-scheme: dark)'
+          ).matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

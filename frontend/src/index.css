@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ *
+ * Design tokens — light theme by default, overridden under `.dark`.   *
+ * Values are raw HSL channels so Tailwind can apply opacity modifiers.*
+ * ------------------------------------------------------------------ */
+@layer base {
+  :root {
+    --background: 220 33% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    --primary: 245 75% 59%;
+    --primary-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 245 75% 59%;
+
+    --success: 152 60% 40%;
+    --danger: 0 72% 51%;
+    --warning: 38 92% 50%;
+  }
+
+  .dark {
+    --background: 222 47% 7%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 40% 11%;
+    --card-foreground: 210 40% 96%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --primary: 245 80% 67%;
+    --primary-foreground: 222 47% 7%;
+
+    --border: 217 33% 20%;
+    --input: 217 33% 22%;
+    --ring: 245 80% 67%;
+
+    --success: 152 55% 48%;
+    --danger: 0 72% 60%;
+    --warning: 38 92% 56%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Keyboard focus is always clearly visible (accessibility). */
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply rounded-2xl border border-border bg-card text-card-foreground shadow-soft;
+  }
+
+  /* Decorative gradient used on the landing hero and auth panels. */
+  .gradient-mesh {
+    background-image:
+      radial-gradient(at 0% 0%, hsl(var(--primary) / 0.18) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsl(265 80% 60% / 0.16) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsl(var(--primary) / 0.12) 0px, transparent 50%);
+  }
+}
+
+/* Respect users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

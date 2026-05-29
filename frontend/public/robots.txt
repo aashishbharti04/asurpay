@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# AsurPay — https://github.com/aashishbharti04/asurpay

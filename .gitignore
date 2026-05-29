@@ -1,0 +1,52 @@
+# ─── Python / backend ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── Node / frontend ────────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# ─── Environment & secrets (never commit real secrets) ──────────────
+.env
+.env.*
+!.env.example
+
+# ─── Playwright (screenshot tool) ───────────────────────────────────
+test-results/
+playwright-report/
+/tools/screenshots/node_modules/
+
+# ─── Editors / IDEs ─────────────────────────────────────────────────
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# ─── Claude Code local config ───────────────────────────────────────
+.claude/
+
+# ─── OS files ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Microsoft Office lock/temp files ───────────────────────────────
+~$*
+
+# ─── Logs ───────────────────────────────────────────────────────────
+*.log
+npm-debug.log*

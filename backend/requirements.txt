@@ -1,0 +1,11 @@
+# Runtime dependencies
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+SQLAlchemy>=2.0,<3.0
+pydantic>=2.7
+pydantic-settings>=2.3
+PyJWT>=2.8
+python-dotenv>=1.0
+
+# Optional production database driver (uncomment to use MySQL):
+# PyMySQL>=1.1
